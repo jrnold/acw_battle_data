@@ -7,6 +7,8 @@
 [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-lightgrey.svg)](http://creativecommons.org/licenses/by/4.0/)
 [![Code: BSD 3-Clause](https://img.shields.io/badge/code-BSD%203--Clause-blue.svg)](LICENSE)
 
+**Status: stable.** Data complete; corrections welcome.
+
 ## Download
 
 Download the latest version from [figshare](https://figshare.com/articles/acw_battle_data/1515995). 
